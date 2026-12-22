@@ -1,16 +1,27 @@
-## Hi there 👋
+# Halo, saya Muhammad Faisal 👋
 
-<!--
-**MuhammadFaisal213/MuhammadFaisal213** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mahasiswa **Sistem Informasi** di **STMIK IKMI Cirebon** yang tertarik pada bisnis, data, dan produk AI. Saya senang menghubungkan pemahaman bisnis dengan teknologi untuk membangun produk yang bermanfaat.
 
-Here are some ideas to get you started:
+## Fokus saat ini
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Menyelesaikan skripsi Sistem Informasi dengan fokus **Sistem Pendukung Keputusan**
+- 🏆 Mengikuti kompetisi bisnis, termasuk **TERANG Me Fair 6.0** dan **GDGoC IPB Refeel**
+- 🍫 Menjadi **PIC Wielova by browie**
+- 🚀 Menjalankan **GTM Engineering di sinwaz** untuk Yehuy, Simak, dan Celengan
+- 💼 Magang **Business Development di JOY (Job On Yours)**
+
+## Minat & keahlian
+
+- Sistem Informasi & Sistem Pendukung Keputusan
+- Business Development & go-to-market (GTM) strategy
+- Analisis data untuk keputusan bisnis
+- Pengembangan produk AI
+- HTML & GitHub
+
+## Statistik GitHub
+
+![Statistik GitHub MuhammadFaisal213](https://github-readme-stats.vercel.app/api?username=MuhammadFaisal213&show_icons=true&theme=default)
+
+---
+
+📍 Cirebon, Indonesia
